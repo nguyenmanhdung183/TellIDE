@@ -38,7 +38,7 @@ chmod -R a+rX,go-w "$pkg"
 chmod 4755 "$root/chrome-sandbox"
 cat > "$pkg/DEBIAN/control" <<END
 Package: telide
-Version: 0.2.0~internal1
+Version: 0.2.1~internal1
 Architecture: amd64
 Maintainer: TelIDE Lab <lab@example.invalid>
 Depends: $(dpkg-deb -f cache/base.deb Depends), openssh-client, jq, curl, libssl3 | libssl3t64
@@ -54,4 +54,4 @@ Exec=/usr/bin/telide %F
 Categories=Development;IDE;
 Terminal=false
 END
-dpkg-deb --root-owner-group -Zzstd -z3 --build "$pkg" telide-0.2-amd64.deb
+dpkg-deb --root-owner-group -Zzstd -z3 --build "$pkg" telide-0.2.1-amd64.deb

@@ -1,14 +1,16 @@
+> Phiên bản 0.2.1 mở Explorer khi vào workspace lần đầu. Mặc định mới áp dụng cho profile mới. Dùng Ctrl+Shift+E để hiện Explorer bất kỳ lúc nào.
+
 # TelIDE 0.2.0~internal1 · Thử nội bộ
 
 Ubuntu 24.04 amd64. Chưa dùng với dữ liệu thật. Tên TelIDE là tạm thời. Cấu hình Cloud AI mặc định tắt, chưa cưỡng chế chặn Internet. Chưa phát hành công khai. Xem LICENSE-REVIEW.md. Bản 0.2 giữ nguyên các phụ thuộc đã duyệt nội bộ, thêm tiện ích C dùng syscall Linux, extension UI và bản vá Open Remote - SSH MIT cho thông báo xác thực multiplexing của OpenSSH.
 
 ## Cài và gỡ
 
-    sha256sum -c package-0.2.sha256
-    sudo apt install ./telide-0.2-amd64.deb
+    sha256sum -c package-0.2.1.sha256
+    sudo apt install ./telide-0.2.1-amd64.deb
     telide
 
-Đóng các cửa sổ trước khi nâng cấp. Để gỡ, dùng sudo apt remove telide. Lệnh giữ dữ liệu, cấu hình và thư mục server. APT cần kho phụ thuộc hệ thống. Khi build từ nguồn, xem README.md, cài thêm GCC và Linux headers. Gói mới mang tên telide-0.2-amd64.deb.
+Đóng các cửa sổ trước khi nâng cấp. Để gỡ, dùng sudo apt remove telide. Lệnh giữ dữ liệu, cấu hình và thư mục server. APT cần kho phụ thuộc hệ thống. Khi build từ nguồn, xem README.md, cài thêm GCC và Linux headers. Gói mới mang tên telide-0.2.1-amd64.deb.
 
 ## SSH
 

@@ -2,7 +2,7 @@
 # Run as a dedicated non-root lab user in a fresh Ubuntu 24.04 container.
 set -euo pipefail
 test "$(id -u)" != 0
-test "$(dpkg-query -W -f='${Version}' telide)" = '0.2.0~internal1'
+test "$(dpkg-query -W -f='${Version}' telide)" = '0.2.1~internal1'
 test "$(jq -r .allowCloud /etc/telide/policy.json)" = false
 telide --version | grep -Fx '1.143.17232'
 cfg="$HOME/.config/TelIDE/User/settings.json"

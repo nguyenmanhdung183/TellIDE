@@ -44,6 +44,9 @@ exports.activate=ctx=>{
   }
  }})
  ctx.subscriptions.push(tree)
+ if(v.workspace.workspaceFolders?.length&&!ctx.workspaceState.get("explorerOpened")){
+  cmd("workbench.view.explorer").then(()=>ctx.workspaceState.update("explorerOpened",true),()=>{})
+ }
  function show(g){
   active=g
   if(pages.has(g)){pages.get(g).reveal();return}
