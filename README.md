@@ -1,3 +1,41 @@
+# TelIDE 0.2.2 · Ubuntu amd64 · Thử nội bộ
+
+## Chọn nơi sửa
+
+| Thành phần | Mã nguồn |
+|---|---|
+| VSCodium 1.143.17232 | [Build và cấu hình](upstream/vscodium) · [Bản vá](upstream/vscodium/patches) |
+| Code OSS 1.143.1 | [Mã TypeScript](upstream/vscode/src) · [Extension tích hợp](upstream/vscode/extensions) |
+| Giao diện IDE | [Sidebar](upstream/vscode/src/vs/workbench/browser/parts/sidebar) · [Editor](upstream/vscode/src/vs/workbench/browser/parts/editor) · [Thanh trạng thái](upstream/vscode/src/vs/workbench/browser/parts/statusbar) |
+| TelIDE | [Sessions và đăng nhập](ui) · [HarnessKit và quota](core) · [Cấu hình](defaults.json) · [Máy chủ](server) |
+
+## Tùy biến lõi IDE
+
+    GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/nguyenmanhdung183/TellIDE.git
+    cd TellIDE
+    bash prepare-source.sh
+
+Gói ZIP lớn không cần thiết khi chỉnh mã. Hai cây mã nguồn nằm trực tiếp trong repo. Sửa trong upstream/vscode và upstream/vscodium. Script lấy nội dung hiện tại của các file được Git theo dõi, kể cả thay đổi chưa commit. Dùng git add cho file mới trước khi chạy lại script. Cần Bash, Git, tar, jq và coreutils cho bước chuẩn bị.
+
+Script in ra lệnh chạy dev/build.sh -s trong bản sao tạm. Chỉ chạy lệnh đó trong bản sao, vì script upstream có bước đặt lại cây Git. Mỗi lần sửa, chạy lại prepare-source.sh từ repo chính. Xem [yêu cầu build Linux](upstream/vscodium/docs/howto-build.md) và [phiên bản Node.js](upstream/vscode/.nvmrc). Cần chuẩn bị các phụ thuộc riêng, bao gồm Electron và npm. Đã kiểm tra bước tạo bản sao, chưa biên dịch trọn bộ IDE từ nguồn. Kết quả build upstream chưa tự tích hợp các phần TelIDE trong ui và core.
+
+Nguồn [VSCodium](https://github.com/VSCodium/vscodium/tree/ca7f7b44b5e5c3faa663f6cdc043998f71936653) chỉ định [Code OSS](https://github.com/microsoft/vscode/tree/e646868227c3e3a9e3f24277c8c7220be42c0be7) trong [stable.json](upstream/vscodium/upstream/stable.json). Đã lược [98 tệp cache kiểm thử Copilot](upstream/omitted-test-cache.txt) lưu bằng Git LFS ở upstream. Các bài thử phụ thuộc cache này cần khôi phục dữ liệu từ repo gốc.
+
+## Đóng gói nhanh và offline
+
+[Tải bộ ZIP offline](./TelIDE-0.2.2-offline.zip) bằng Download raw file trên GitHub. Nếu đã clone, cài Git LFS và chạy lệnh sau từ thư mục repo.
+
+    git lfs pull
+    sha256sum -c offline-zip.sha256
+    unzip TelIDE-0.2.2-offline.zip
+    cd telide-offline
+    cat OFFLINE.md
+    bash build.sh
+
+ZIP là bản chụp 0.2.2. Cả ZIP lẫn build.sh ở thư mục gốc sử dụng binary VSCodium đã biên dịch sẵn, không lấy thay đổi trong upstream/. Xem [hướng dẫn TelIDE](GUIDE-0.2.md) và [giấy phép](LICENSE-REVIEW.md). Chỉ dùng nội bộ.
+
+---
+
 > Bản 0.2 xem [hướng dẫn mới](GUIDE-0.2.md). Nội dung dưới đây ghi lại phiên bản 0.1.
 
 # TelIDE 0.1.0~internal2
