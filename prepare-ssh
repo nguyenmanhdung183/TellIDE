@@ -1,0 +1,30 @@
+#!/bin/bash
+set -euo pipefail
+[[ $# == 1 && $1 =~ ^[A-Za-z0-9_][A-Za-z0-9_.@-]*$ ]] || { echo 'telide-ssh <SSH config alias>' >&2; exit 2; }
+cd /opt/telide
+ext=resources/app/extensions
+tar cf - remote.tgz clang "$ext/telide-core" "$ext/vscode-clangd" claude | ssh -o StrictHostKeyChecking=yes -o ForwardAgent=no -o BatchMode=yes "$1" '
+set -eu
+umask 077
+test "$(uname -sm)" = "Linux x86_64"
+base=$HOME/.telide-server/bin
+mkdir -p "$base"
+dst=$base/c072cf642cbbadabefa22f39c58cc902a8b7427f
+if [ -e "$dst" ]; then
+ cat >/dev/null
+ test -f "$dst/.telide-0.1.2"
+ exit
+fi
+d=$(mktemp -d "$base/.stage.XXXXXXXX")
+cd "$d"
+tar xf -
+tar xzf remote.tgz
+mv resources/app/extensions/* extensions/
+sed -i "2i export PATH=\"\$(dirname \"\$0\")/../clang/bin:\$PATH\"" bin/codium-server
+chmod 755 bin/codium-server
+./clang/bin/clangd --version
+./extensions/telide-core/hk --version
+./bin/codium-server --version
+touch .telide-0.1.2
+mv -T "$d" "$dst"
+'

@@ -1,0 +1,14 @@
+#!/bin/bash
+set -eu
+root=/opt/telide
+profile="${XDG_CONFIG_HOME:-$HOME/.config}/TelIDE/User"
+mkdir -p -m 700 "$profile"
+if [[ ! -e "$profile/settings.json" ]]; then
+  (set -C; umask 077; cat "$root/defaults.json" > "$profile/settings.json") || exit 1
+fi
+export PATH="$root/clang/bin:$PATH"
+cli=("$root/bin/codium" --user-data-dir "${XDG_CONFIG_HOME:-$HOME/.config}/TelIDE" --extensions-dir "$HOME/.telide/extensions")
+if ! "$root/claude" "${cli[@]}"; then
+  exec "${cli[@]}" --disable-extension Anthropic.claude-code "$@"
+fi
+exec "${cli[@]}" "$@"

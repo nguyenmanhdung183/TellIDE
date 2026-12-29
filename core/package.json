@@ -1,0 +1,28 @@
+{
+  "name": "telide-core",
+  "publisher": "telide",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.100.0"
+  },
+  "extensionKind": [
+    "workspace"
+  ],
+  "main": "./main.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": false
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "telide.skills",
+        "title": "TelIDE: HarnessKit"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+{"name":"telide-lab-probe","publisher":"lab","version":"0.0.1","engines":{"vscode":"^1.100.0"},"main":"./run.js","extensionKind":["ui"]}

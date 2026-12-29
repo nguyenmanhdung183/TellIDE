@@ -1,0 +1,371 @@
+﻿Group,Component,Version,Declared license (unverified)
+HarnessKit,adler2,v2.0.1,0BSD OR MIT OR Apache-2.0
+HarnessKit,ahash,v0.8.12,MIT OR Apache-2.0
+HarnessKit,aho-corasick,v1.1.4,Unlicense OR MIT
+HarnessKit,allocator-api2,v0.2.21,MIT OR Apache-2.0
+HarnessKit,ansi-str,v0.9.0,MIT
+HarnessKit,ansitok,v0.3.0,MIT
+HarnessKit,anstream,v1.0.0,MIT OR Apache-2.0
+HarnessKit,anstyle,v1.0.14,MIT OR Apache-2.0
+HarnessKit,anstyle-parse,v1.0.0,MIT OR Apache-2.0
+HarnessKit,anstyle-query,v1.1.5,MIT OR Apache-2.0
+HarnessKit,anyhow,v1.0.102,MIT OR Apache-2.0
+HarnessKit,arrayvec,v0.7.6,MIT OR Apache-2.0
+HarnessKit,atomic-waker,v1.1.2,Apache-2.0 OR MIT
+HarnessKit,autocfg,v1.5.0,Apache-2.0 OR MIT
+HarnessKit,axum,v0.8.9,MIT
+HarnessKit,axum-core,v0.5.6,MIT
+HarnessKit,base64,v0.22.1,MIT OR Apache-2.0
+HarnessKit,bitflags,v1.3.2,MIT/Apache-2.0
+HarnessKit,bitflags,v2.11.0,MIT OR Apache-2.0
+HarnessKit,block-buffer,v0.10.4,MIT OR Apache-2.0
+HarnessKit,bumpalo,v3.20.2,MIT OR Apache-2.0
+HarnessKit,byteorder,v1.5.0,Unlicense OR MIT
+HarnessKit,bytes,v1.11.1,MIT
+HarnessKit,cc,v1.2.57,MIT OR Apache-2.0
+HarnessKit,cfg-if,v1.0.4,MIT OR Apache-2.0
+HarnessKit,chrono,v0.4.44,MIT OR Apache-2.0
+HarnessKit,clap,v4.6.0,MIT OR Apache-2.0
+HarnessKit,clap_builder,v4.6.0,MIT OR Apache-2.0
+HarnessKit,clap_derive,v4.6.0,MIT OR Apache-2.0
+HarnessKit,clap_lex,v1.1.0,MIT OR Apache-2.0
+HarnessKit,colorchoice,v1.0.5,MIT OR Apache-2.0
+HarnessKit,colored,v3.1.1,MPL-2.0
+HarnessKit,comfy-table,v7.2.2,MIT
+HarnessKit,console,v0.16.3,MIT
+HarnessKit,cpufeatures,v0.2.17,MIT OR Apache-2.0
+HarnessKit,crc32fast,v1.5.0,MIT OR Apache-2.0
+HarnessKit,crossterm,v0.29.0,MIT
+HarnessKit,crypto-common,v0.1.7,MIT OR Apache-2.0
+HarnessKit,darling,v0.20.11,MIT
+HarnessKit,darling_core,v0.20.11,MIT
+HarnessKit,darling_macro,v0.20.11,MIT
+HarnessKit,derive_builder,v0.20.2,MIT OR Apache-2.0
+HarnessKit,derive_builder_core,v0.20.2,MIT OR Apache-2.0
+HarnessKit,derive_builder_macro,v0.20.2,MIT OR Apache-2.0
+HarnessKit,digest,v0.10.7,MIT OR Apache-2.0
+HarnessKit,dirs,v6.0.0,MIT OR Apache-2.0
+HarnessKit,dirs-sys,v0.5.0,MIT OR Apache-2.0
+HarnessKit,displaydoc,v0.2.5,MIT OR Apache-2.0
+HarnessKit,document-features,v0.2.12,MIT OR Apache-2.0
+HarnessKit,dunce,v1.0.5,CC0-1.0 OR MIT-0 OR Apache-2.0
+HarnessKit,either,v1.16.0,MIT OR Apache-2.0
+HarnessKit,encoding_rs,v0.8.35,(Apache-2.0 OR MIT) AND BSD-3-Clause
+HarnessKit,equivalent,v1.0.2,Apache-2.0 OR MIT
+HarnessKit,errno,v0.3.14,MIT OR Apache-2.0
+HarnessKit,fallible-iterator,v0.3.0,MIT/Apache-2.0
+HarnessKit,fallible-streaming-iterator,v0.1.9,MIT/Apache-2.0
+HarnessKit,fastrand,v2.3.0,Apache-2.0 OR MIT
+HarnessKit,filetime,v0.2.27,MIT/Apache-2.0
+HarnessKit,find-msvc-tools,v0.1.9,MIT OR Apache-2.0
+HarnessKit,flate2,v1.1.9,MIT OR Apache-2.0
+HarnessKit,fnv,v1.0.7,Apache-2.0 / MIT
+HarnessKit,foldhash,v0.1.5,Zlib
+HarnessKit,foreign-types,v0.3.2,MIT/Apache-2.0
+HarnessKit,foreign-types-shared,v0.1.1,MIT/Apache-2.0
+HarnessKit,form_urlencoded,v1.2.2,MIT OR Apache-2.0
+HarnessKit,fs2,v0.4.3,MIT/Apache-2.0
+HarnessKit,futures-channel,v0.3.32,MIT OR Apache-2.0
+HarnessKit,futures-core,v0.3.32,MIT OR Apache-2.0
+HarnessKit,futures-io,v0.3.32,MIT OR Apache-2.0
+HarnessKit,futures-sink,v0.3.32,MIT OR Apache-2.0
+HarnessKit,futures-task,v0.3.32,MIT OR Apache-2.0
+HarnessKit,futures-util,v0.3.32,MIT OR Apache-2.0
+HarnessKit,generic-array,v0.14.7,MIT
+HarnessKit,gethostname,v1.1.0,Apache-2.0
+HarnessKit,getrandom,v0.3.4,MIT OR Apache-2.0
+HarnessKit,getrandom,v0.4.2,MIT OR Apache-2.0
+HarnessKit,getset,v0.1.7,MIT
+HarnessKit,glob,v0.3.3,MIT OR Apache-2.0
+HarnessKit,h2,v0.4.13,MIT
+HarnessKit,hashbrown,v0.14.5,MIT OR Apache-2.0
+HarnessKit,hashbrown,v0.15.5,MIT OR Apache-2.0
+HarnessKit,hashbrown,v0.16.1,MIT OR Apache-2.0
+HarnessKit,hashlink,v0.9.1,MIT OR Apache-2.0
+HarnessKit,heck,v0.5.0,MIT OR Apache-2.0
+HarnessKit,hk-cli,v1.18.2,Apache-2.0 
+HarnessKit,hk-core,v1.18.2,Apache-2.0 
+HarnessKit,hk-web,v1.18.2,Apache-2.0 
+HarnessKit,http,v1.4.0,MIT OR Apache-2.0
+HarnessKit,http-body,v1.0.1,MIT
+HarnessKit,http-body-util,v0.1.3,MIT
+HarnessKit,http-range-header,v0.4.2,MIT
+HarnessKit,httparse,v1.10.1,MIT OR Apache-2.0
+HarnessKit,httpdate,v1.0.3,MIT OR Apache-2.0
+HarnessKit,hyper,v1.8.1,MIT
+HarnessKit,hyper-tls,v0.6.0,MIT/Apache-2.0
+HarnessKit,hyper-util,v0.1.20,MIT
+HarnessKit,iana-time-zone,v0.1.65,MIT OR Apache-2.0
+HarnessKit,icu_collections,v2.1.1,Unicode-3.0
+HarnessKit,icu_locale_core,v2.1.1,Unicode-3.0
+HarnessKit,icu_normalizer,v2.1.1,Unicode-3.0
+HarnessKit,icu_normalizer_data,v2.1.1,Unicode-3.0
+HarnessKit,icu_properties,v2.1.2,Unicode-3.0
+HarnessKit,icu_properties_data,v2.1.2,Unicode-3.0
+HarnessKit,icu_provider,v2.1.1,Unicode-3.0
+HarnessKit,ident_case,v1.0.1,MIT/Apache-2.0
+HarnessKit,idna,v1.1.0,MIT OR Apache-2.0
+HarnessKit,idna_adapter,v1.2.1,Apache-2.0 OR MIT
+HarnessKit,indexmap,v2.13.0,Apache-2.0 OR MIT
+HarnessKit,inotify,v0.10.2,ISC
+HarnessKit,inotify-sys,v0.1.5,ISC
+HarnessKit,instant,v0.1.13,BSD-3-Clause
+HarnessKit,ipnet,v2.12.0,MIT OR Apache-2.0
+HarnessKit,iri-string,v0.7.11,MIT OR Apache-2.0
+HarnessKit,is_terminal_polyfill,v1.70.2,MIT OR Apache-2.0
+HarnessKit,itoa,v1.0.18,MIT OR Apache-2.0
+HarnessKit,jsonc-parser,v0.32.3,MIT
+HarnessKit,libc,v0.2.183,MIT OR Apache-2.0
+HarnessKit,libsqlite3-sys,v0.30.1,MIT
+HarnessKit,linux-raw-sys,v0.12.1,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
+HarnessKit,litemap,v0.8.1,Unicode-3.0
+HarnessKit,litrs,v1.0.0,MIT OR Apache-2.0
+HarnessKit,local-ip-address,v0.6.13,MIT OR Apache-2.0
+HarnessKit,lock_api,v0.4.14,MIT OR Apache-2.0
+HarnessKit,log,v0.4.29,MIT OR Apache-2.0
+HarnessKit,lru,v0.12.5,MIT
+HarnessKit,matchit,v0.8.4,MIT AND BSD-3-Clause
+HarnessKit,memchr,v2.8.0,Unlicense OR MIT
+HarnessKit,mime,v0.3.17,MIT OR Apache-2.0
+HarnessKit,mime_guess,v2.0.5,MIT
+HarnessKit,minimal-lexical,v0.2.1,MIT/Apache-2.0
+HarnessKit,miniz_oxide,v0.8.9,MIT OR Zlib OR Apache-2.0
+HarnessKit,mio,v1.1.1,MIT
+HarnessKit,native-tls,v0.2.18,MIT OR Apache-2.0
+HarnessKit,neli,v0.7.4,BSD-3-Clause
+HarnessKit,neli-proc-macros,v0.2.2,BSD-3-Clause
+HarnessKit,nom,v7.1.3,MIT
+HarnessKit,notify,v7.0.0,CC0-1.0
+HarnessKit,notify-types,v1.0.1,MIT OR Apache-2.0
+HarnessKit,num-traits,v0.2.19,MIT OR Apache-2.0
+HarnessKit,once_cell,v1.21.4,MIT OR Apache-2.0
+HarnessKit,openssl,v0.10.76,Apache-2.0
+HarnessKit,openssl-macros,v0.1.1,MIT/Apache-2.0
+HarnessKit,openssl-probe,v0.2.1,MIT OR Apache-2.0
+HarnessKit,openssl-sys,v0.9.112,MIT
+HarnessKit,option-ext,v0.2.0,MPL-2.0
+HarnessKit,parking_lot,v0.12.5,MIT OR Apache-2.0
+HarnessKit,parking_lot_core,v0.9.12,MIT OR Apache-2.0
+HarnessKit,percent-encoding,v2.3.2,MIT OR Apache-2.0
+HarnessKit,pin-project-lite,v0.2.17,Apache-2.0 OR MIT
+HarnessKit,pin-utils,v0.1.0,MIT OR Apache-2.0
+HarnessKit,pkg-config,v0.3.32,MIT OR Apache-2.0
+HarnessKit,potential_utf,v0.1.4,Unicode-3.0
+HarnessKit,ppv-lite86,v0.2.21,MIT OR Apache-2.0
+HarnessKit,proc-macro2,v1.0.106,MIT OR Apache-2.0
+HarnessKit,quote,v1.0.45,MIT OR Apache-2.0
+HarnessKit,rand,v0.9.4,MIT OR Apache-2.0
+HarnessKit,rand_chacha,v0.9.0,MIT OR Apache-2.0
+HarnessKit,rand_core,v0.9.5,MIT OR Apache-2.0
+HarnessKit,regex,v1.12.3,MIT OR Apache-2.0
+HarnessKit,regex-automata,v0.4.14,MIT OR Apache-2.0
+HarnessKit,regex-syntax,v0.8.10,MIT OR Apache-2.0
+HarnessKit,reqwest,v0.12.28,MIT OR Apache-2.0
+HarnessKit,rusqlite,v0.32.1,MIT
+HarnessKit,rust-embed,v8.11.0,MIT
+HarnessKit,rust-embed-impl,v8.11.0,MIT
+HarnessKit,rust-embed-utils,v8.11.0,MIT
+HarnessKit,rustix,v1.1.4,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
+HarnessKit,rustls-pki-types,v1.14.0,MIT OR Apache-2.0
+HarnessKit,ryu,v1.0.23,Apache-2.0 OR BSL-1.0
+HarnessKit,same-file,v1.0.6,Unlicense/MIT
+HarnessKit,scopeguard,v1.2.0,MIT OR Apache-2.0
+HarnessKit,semver,v1.0.27,MIT OR Apache-2.0
+HarnessKit,serde,v1.0.228,MIT OR Apache-2.0
+HarnessKit,serde_core,v1.0.228,MIT OR Apache-2.0
+HarnessKit,serde_derive,v1.0.228,MIT OR Apache-2.0
+HarnessKit,serde_json,v1.0.149,MIT OR Apache-2.0
+HarnessKit,serde_path_to_error,v0.1.20,MIT OR Apache-2.0
+HarnessKit,serde_spanned,v0.6.9,MIT OR Apache-2.0
+HarnessKit,serde_urlencoded,v0.7.1,MIT/Apache-2.0
+HarnessKit,serde_yaml,v0.9.34+deprecated,MIT OR Apache-2.0
+HarnessKit,sha2,v0.10.9,MIT OR Apache-2.0
+HarnessKit,shlex,v1.3.0,MIT OR Apache-2.0
+HarnessKit,signal-hook-registry,v1.4.8,MIT OR Apache-2.0
+HarnessKit,simd-adler32,v0.3.8,MIT
+HarnessKit,slab,v0.4.12,MIT
+HarnessKit,smallvec,v1.15.1,MIT OR Apache-2.0
+HarnessKit,socket2,v0.6.3,MIT OR Apache-2.0
+HarnessKit,stable_deref_trait,v1.2.1,MIT OR Apache-2.0
+HarnessKit,strsim,v0.11.1,MIT
+HarnessKit,syn,v2.0.117,MIT OR Apache-2.0
+HarnessKit,sync_wrapper,v1.0.2,Apache-2.0
+HarnessKit,synstructure,v0.13.2,MIT
+HarnessKit,tempfile,v3.27.0,MIT OR Apache-2.0
+HarnessKit,thiserror,v2.0.18,MIT OR Apache-2.0
+HarnessKit,thiserror-impl,v2.0.18,MIT OR Apache-2.0
+HarnessKit,tinystr,v0.8.2,Unicode-3.0
+HarnessKit,tokio,v1.50.0,MIT
+HarnessKit,tokio-macros,v2.6.1,MIT
+HarnessKit,tokio-native-tls,v0.3.1,MIT
+HarnessKit,tokio-util,v0.7.18,MIT
+HarnessKit,toml,v0.8.23,MIT OR Apache-2.0
+HarnessKit,toml_datetime,v0.6.11,MIT OR Apache-2.0
+HarnessKit,toml_edit,v0.22.27,MIT OR Apache-2.0
+HarnessKit,toml_write,v0.1.2,MIT OR Apache-2.0
+HarnessKit,tower,v0.5.3,MIT
+HarnessKit,tower-http,v0.6.8,MIT
+HarnessKit,tower-layer,v0.3.3,MIT
+HarnessKit,tower-service,v0.3.3,MIT
+HarnessKit,tracing,v0.1.44,MIT
+HarnessKit,tracing-core,v0.1.36,MIT
+HarnessKit,try-lock,v0.2.5,MIT
+HarnessKit,typenum,v1.19.0,MIT OR Apache-2.0
+HarnessKit,unicase,v2.9.0,MIT OR Apache-2.0
+HarnessKit,unicode-ident,v1.0.24,(MIT OR Apache-2.0) AND Unicode-3.0
+HarnessKit,unicode-segmentation,v1.13.1,MIT OR Apache-2.0
+HarnessKit,unicode-width,v0.2.2,MIT OR Apache-2.0
+HarnessKit,unsafe-libyaml,v0.2.11,MIT
+HarnessKit,url,v2.5.8,MIT OR Apache-2.0
+HarnessKit,utf8_iter,v1.0.4,Apache-2.0 OR MIT
+HarnessKit,utf8parse,v0.2.2,Apache-2.0 OR MIT
+HarnessKit,uuid,v1.22.0,Apache-2.0 OR MIT
+HarnessKit,vcpkg,v0.2.15,MIT/Apache-2.0
+HarnessKit,version_check,v0.9.5,MIT/Apache-2.0
+HarnessKit,vte,v0.14.1,Apache-2.0 OR MIT
+HarnessKit,walkdir,v2.5.0,Unlicense/MIT
+HarnessKit,want,v0.3.1,MIT
+HarnessKit,winnow,v0.7.15,MIT
+HarnessKit,writeable,v0.6.2,Unicode-3.0
+HarnessKit,yoke,v0.8.1,Unicode-3.0
+HarnessKit,yoke-derive,v0.8.1,Unicode-3.0
+HarnessKit,zerocopy,v0.8.47,BSD-2-Clause OR Apache-2.0 OR MIT
+HarnessKit,zerofrom,v0.1.6,Unicode-3.0
+HarnessKit,zerofrom-derive,v0.1.6,Unicode-3.0
+HarnessKit,zeroize,v1.8.2,Apache-2.0 OR MIT
+HarnessKit,zerotrie,v0.2.3,Unicode-3.0
+HarnessKit,zerovec,v0.11.5,Unicode-3.0
+HarnessKit,zerovec-derive,v0.11.2,Unicode-3.0
+HarnessKit,zip,v2.4.2,MIT
+HarnessKit,zmij,v1.0.21,MIT
+HarnessKit,zopfli,v0.8.3,Apache-2.0
+IDE,jeanp413.open-remote-ssh,0.6.2,REVIEW
+IDE,llvm-vs-code-extensions.vscode-clangd,0.6.0,MIT
+IDE,ms-vscode.js-debug,1.140.0,MIT
+IDE,ms-vscode.js-debug-companion,1.1.3,MIT
+IDE,ms-vscode.vscode-js-profile-table,1.0.11,MIT
+IDE,telide.telide-core,0.1.0,REVIEW
+IDE,vscode.bat,10.0.0,MIT
+IDE,vscode.builtin-notebook-renderers,10.0.0,MIT
+IDE,vscode.clojure,10.0.0,MIT
+IDE,vscode.coffeescript,10.0.0,MIT
+IDE,vscode.configuration-editing,10.0.0,MIT
+IDE,vscode.cpp,10.0.0,MIT
+IDE,vscode.csharp,10.0.0,MIT
+IDE,vscode.css,10.0.0,MIT
+IDE,vscode.css-language-features,10.0.0,MIT
+IDE,vscode.dart,10.0.0,MIT
+IDE,vscode.debug-auto-launch,10.0.0,MIT
+IDE,vscode.debug-server-ready,10.0.0,MIT
+IDE,vscode.diff,10.0.0,MIT
+IDE,vscode.docker,10.0.0,MIT
+IDE,vscode.dotenv,10.0.0,MIT
+IDE,vscode.emmet,10.0.0,MIT
+IDE,vscode.extension-editing,10.0.0,MIT
+IDE,vscode.fsharp,10.0.0,MIT
+IDE,vscode.git,10.0.0,MIT
+IDE,vscode.git-base,10.0.0,MIT
+IDE,vscode.github,0.0.1,MIT
+IDE,vscode.github-authentication,0.0.2,MIT
+IDE,vscode.go,10.0.0,MIT
+IDE,vscode.groovy,10.0.0,MIT
+IDE,vscode.grunt,10.0.0,MIT
+IDE,vscode.gulp,10.0.0,MIT
+IDE,vscode.handlebars,10.0.0,MIT
+IDE,vscode.hlsl,10.0.0,MIT
+IDE,vscode.html,10.0.0,MIT
+IDE,vscode.html-language-features,10.0.0,MIT
+IDE,vscode.ini,10.0.0,MIT
+IDE,vscode.ipynb,10.0.0,MIT
+IDE,vscode.jake,10.0.0,MIT
+IDE,vscode.java,10.0.0,MIT
+IDE,vscode.javascript,10.0.0,MIT
+IDE,vscode.json,10.0.0,MIT
+IDE,vscode.json-language-features,10.0.0,MIT
+IDE,vscode.julia,10.0.0,MIT
+IDE,vscode.latex,10.0.0,MIT
+IDE,vscode.less,10.0.0,MIT
+IDE,vscode.log,10.0.0,MIT
+IDE,vscode.lua,10.0.0,MIT
+IDE,vscode.make,10.0.0,MIT
+IDE,vscode.markdown,30.0.0,MIT
+IDE,vscode.markdown-language-features,10.0.0,MIT
+IDE,vscode.markdown-math,10.0.0,MIT
+IDE,vscode.media-preview,10.0.0,MIT
+IDE,vscode.merge-conflict,10.0.0,MIT
+IDE,vscode.mermaid-markdown-features,10.0.0,MIT
+IDE,vscode.microsoft-authentication,0.0.1,MIT
+IDE,vscode.npm,10.0.0,MIT
+IDE,vscode.objective-c,10.0.0,MIT
+IDE,vscode.perl,10.0.0,MIT
+IDE,vscode.php,10.0.0,MIT
+IDE,vscode.php-language-features,10.0.0,MIT
+IDE,vscode.powershell,10.0.0,MIT
+IDE,vscode.prompt,10.0.0,MIT
+IDE,vscode.pug,10.0.0,MIT
+IDE,vscode.python,10.0.0,MIT
+IDE,vscode.r,10.0.0,MIT
+IDE,vscode.razor,10.0.0,MIT
+IDE,vscode.references-view,10.0.0,MIT
+IDE,vscode.restructuredtext,10.0.0,MIT
+IDE,vscode.ruby,10.0.0,MIT
+IDE,vscode.rust,10.0.0,MIT
+IDE,vscode.scss,10.0.0,MIT
+IDE,vscode.search-result,10.0.0,MIT
+IDE,vscode.shaderlab,10.0.0,MIT
+IDE,vscode.shellscript,10.0.0,MIT
+IDE,vscode.simple-browser,10.0.0,MIT
+IDE,vscode.sql,10.0.0,MIT
+IDE,vscode.swift,10.0.0,MIT
+IDE,vscode.terminal-suggest,1.0.1,MIT
+IDE,vscode.theme-abyss,10.0.0,MIT
+IDE,vscode.theme-defaults,10.0.0,MIT
+IDE,vscode.theme-kimbie-dark,10.0.0,MIT
+IDE,vscode.theme-monokai,10.0.0,MIT
+IDE,vscode.theme-monokai-dimmed,10.0.0,MIT
+IDE,vscode.theme-quietlight,10.0.0,MIT
+IDE,vscode.theme-red,10.0.0,MIT
+IDE,vscode.theme-solarized-dark,10.0.0,MIT
+IDE,vscode.theme-solarized-light,10.0.0,MIT
+IDE,vscode.theme-tomorrow-night-blue,10.0.0,MIT
+IDE,vscode.tunnel-forwarding,10.0.0,MIT
+IDE,vscode.typescript,10.0.0,MIT
+IDE,vscode.typescript-language-features,10.0.0,MIT
+IDE,vscode.vb,10.0.0,MIT
+IDE,vscode.vscode-modern-icons,1.0.0,MIT
+IDE,vscode.vscode-theme-seti,10.0.0,MIT
+IDE,vscode.xml,10.0.0,MIT
+IDE,vscode.yaml,10.0.0,MIT
+Remote,ms-vscode.js-debug,1.140.0,MIT
+Remote,ms-vscode.js-debug-companion,1.1.3,MIT
+Remote,ms-vscode.vscode-js-profile-table,1.0.11,MIT
+Remote,vscode.configuration-editing,10.0.0,MIT
+Remote,vscode.css-language-features,10.0.0,MIT
+Remote,vscode.debug-auto-launch,10.0.0,MIT
+Remote,vscode.debug-server-ready,10.0.0,MIT
+Remote,vscode.emmet,10.0.0,MIT
+Remote,vscode.extension-editing,10.0.0,MIT
+Remote,vscode.git,10.0.0,MIT
+Remote,vscode.git-base,10.0.0,MIT
+Remote,vscode.github,0.0.1,MIT
+Remote,vscode.github-authentication,0.0.2,MIT
+Remote,vscode.grunt,10.0.0,MIT
+Remote,vscode.gulp,10.0.0,MIT
+Remote,vscode.html-language-features,10.0.0,MIT
+Remote,vscode.ipynb,10.0.0,MIT
+Remote,vscode.jake,10.0.0,MIT
+Remote,vscode.json-language-features,10.0.0,MIT
+Remote,vscode.markdown-language-features,10.0.0,MIT
+Remote,vscode.markdown-math,10.0.0,MIT
+Remote,vscode.media-preview,10.0.0,MIT
+Remote,vscode.merge-conflict,10.0.0,MIT
+Remote,vscode.mermaid-markdown-features,10.0.0,MIT
+Remote,vscode.microsoft-authentication,0.0.1,MIT
+Remote,vscode.npm,10.0.0,MIT
+Remote,vscode.php-language-features,10.0.0,MIT
+Remote,vscode.references-view,10.0.0,MIT
+Remote,vscode.search-result,10.0.0,MIT
+Remote,vscode.simple-browser,10.0.0,MIT
+Remote,vscode.terminal-suggest,1.0.1,MIT
+Remote,vscode.tunnel-forwarding,10.0.0,MIT
+Remote,vscode.typescript-language-features,10.0.0,MIT

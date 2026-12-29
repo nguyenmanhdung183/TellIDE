@@ -1,0 +1,12 @@
+1.143.17232
+c072cf642cbbadabefa22f39c58cc902a8b7427f
+x64
+I[03:53:08.854] Testing features at each token (may be slow in large files)
+I[03:53:08.854] All checks completed, 0 errors
+clangd version 23.1.0 (https://github.com/llvm/llvm-project ea7d852a70e8bdfaf601d6626a760f9771b2c4b4)
+Features: linux+grpc
+Platform: x86_64-unknown-linux-gnu
+hk 1.18.2
+1.143.17232
+c072cf642cbbadabefa22f39c58cc902a8b7427f
+x64
