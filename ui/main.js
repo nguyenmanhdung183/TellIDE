@@ -31,11 +31,11 @@ exports.activate=ctx=>{
   await ctx.workspaceState.update('groups',groups)
   refresh()
  }
- const tree=v.window.createTreeView('telide.sessions',{treeDataProvider:{
+ const tree=v.window.createTreeView('telide.sessions',{showCollapseAll:true,treeDataProvider:{
   onDidChangeTreeData:changes.event,
   getChildren:g=>g?children(g):groups.filter(x=>!x.archive).sort((a,b)=>Number(!!b.pin)-Number(!!a.pin)),
   getTreeItem:x=>{
-   const item=new v.TreeItem(x.name,x.parent?0:2)
+   const item=new v.TreeItem(x.name,x.parent?0:x.collapsed?1:2)
    item.id=x.id;item.contextValue=x.parent?'chat':'session'
    item.description=x.parent?'Claude':String(children(x).length)
    item.iconPath=new v.ThemeIcon(x.parent?'comment':x.pin?'pinned':'folder')
@@ -43,7 +43,7 @@ exports.activate=ctx=>{
    return item
   }
  }})
- ctx.subscriptions.push(tree)
+ ctx.subscriptions.push(tree,tree.onDidCollapseElement(({element})=>{element.collapsed=true;ctx.workspaceState.update('groups',groups)}),tree.onDidExpandElement(({element})=>{element.collapsed=false;ctx.workspaceState.update('groups',groups)}))
  if(v.workspace.workspaceFolders?.length&&!ctx.workspaceState.get("explorerOpened")){
   cmd("workbench.view.explorer").then(()=>ctx.workspaceState.update("explorerOpened",true),()=>{})
  }

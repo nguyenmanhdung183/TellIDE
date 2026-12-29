@@ -1,5 +1,5 @@
 {
- "name":"desk","publisher":"telide","version":"0.2.1","engines":{"vscode":"^1.100.0"},
+ "name":"desk","publisher":"telide","version":"0.2.2","engines":{"vscode":"^1.100.0"},
  "extensionKind":["ui"],"main":"./main.js","activationEvents":["onStartupFinished"],
  "capabilities":{"untrustedWorkspaces":{"supported":true}},
  "contributes":{
