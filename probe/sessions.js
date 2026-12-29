@@ -1,0 +1,22 @@
+const v=require('vscode'),assert=require('assert/strict')
+const run=(n,...a)=>v.commands.executeCommand('telide.'+n,...a)
+const wait=ms=>new Promise(r=>setTimeout(r,ms))
+exports.run=async()=>{
+ await wait(1700)
+ const a=await run('new','SCTP'),x=await run('add',a)
+ assert.equal(typeof x,'string')
+ const first=v.window.tabGroups.activeTabGroup.activeTab
+ const y=await run('add',a)
+ assert.equal(typeof y,'string')
+ const b=await run('new','QA'),z=await run('add',b)
+ assert.equal(typeof z,'string')
+ await wait(700)
+ const tabs=()=>v.window.tabGroups.all.flatMap(g=>g.tabs).filter(t=>t.input?.viewType?.includes('claudeVSCodePanel'))
+ assert.equal(tabs().length,3)
+ console.log('PASS 2 sessions 3 live Claude tabs')
+ await run('switch',x);await wait(600)
+ assert.equal(v.window.tabGroups.activeTabGroup.activeTab,first)
+ assert.equal(tabs().length,3)
+ console.log('PASS switch to original tab')
+ await run('switch',a);await wait(12000)
+}

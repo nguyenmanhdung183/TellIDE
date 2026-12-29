@@ -1,3 +1,5 @@
+> Bản 0.2 xem [hướng dẫn mới](GUIDE-0.2.md). Nội dung dưới đây ghi lại phiên bản 0.1.
+
 # TelIDE 0.1.0~internal2
 
 Bản thử nghiệm giai đoạn 1, chỉ dùng nội bộ với dữ liệu giả lập. Tên TelIDE và Ubuntu 24.04 amd64 là lựa chọn tạm. Chưa được phép phát hành. Không đưa mã nguồn nhạy cảm vào bản thử. Chưa có biện pháp cưỡng chế cách ly Internet. Chỉ thử trong mạng lab có kiểm soát đường ra. Không dùng tùy chọn tắt sandbox của bài test trên máy thật.

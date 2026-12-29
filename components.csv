@@ -244,7 +244,8 @@ IDE,llvm-vs-code-extensions.vscode-clangd,0.6.0,MIT
 IDE,ms-vscode.js-debug,1.140.0,MIT
 IDE,ms-vscode.js-debug-companion,1.1.3,MIT
 IDE,ms-vscode.vscode-js-profile-table,1.0.11,MIT
-IDE,telide.telide-core,0.1.0,REVIEW
+IDE,telide.desk,0.2.0,REVIEW
+IDE,telide.telide-core,0.2.0,REVIEW
 IDE,vscode.bat,10.0.0,MIT
 IDE,vscode.builtin-notebook-renderers,10.0.0,MIT
 IDE,vscode.clojure,10.0.0,MIT

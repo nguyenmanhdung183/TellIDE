@@ -1,0 +1,24 @@
+#!/bin/bash
+set -euo pipefail
+umask 077
+cfg=$1
+alias=$2
+result=$3
+echo 'TelIDE · Nhập mật khẩu hoặc passphrase khi OpenSSH yêu cầu.'
+ssh -F "$cfg" -fN "$alias"
+opts=(-F "$cfg" -o BatchMode=yes -o StrictHostKeyChecking=yes)
+folder=$(ssh "${opts[@]}" "$alias" '
+ set -eu
+ umask 077
+ user=$(id -un)
+ cd "$HOME"
+ test ! -L Data && test ! -L "Data/$user" || exit 2
+ mkdir -p "Data/$user"
+ cd "Data/$user"
+ test "$(stat -c %u .)" = "$(id -u)"
+ chmod 700 .
+ pwd -P')
+echo 'Đang kiểm tra bộ công cụ trên server…'
+TELIDE_SSH_CONFIG="$cfg" /usr/bin/telide-ssh "$alias"
+printf '%s\n' "$folder" > "$result.tmp"
+mv "$result.tmp" "$result"

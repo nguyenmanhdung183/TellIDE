@@ -1,0 +1,21 @@
+#!/bin/bash
+set -euo pipefail
+cfg=/etc/telide/admin-config.json
+[[ $EUID = 0 && $# = 2 && $2 =~ ^[a-z_][a-z0-9_-]*$ && $2 != root ]]
+[[ ! -L "$cfg" && $(stat -c %u:%a "$cfg") = 0:600 ]]
+user=$2
+home=$(getent passwd "$user"|cut -d: -f6)
+[[ "$home" = "/home/$user" && -d "$home" && ! -L "$home" && $(stat -c %u "$home") = "$(id -u "$user")" ]]
+limit=$(jq -er --arg u "$user" '(.users[$u].quota_gb // .defaults.quota_gb)|select(type=="number" and floor==. and .>0 and .<=1000000)' "$cfg")
+echo "$user  $home/Data/$user  $limit GB"
+[[ $1 == --check ]] && exit 0
+[[ $1 == --apply ]] || exit 2
+chmod 700 "$home"
+runuser -u "$user" -- bash -ec '
+umask 077
+cd "$HOME"
+[[ ! -L Data && ! -L Data/$USER ]]
+mkdir -p "Data/$USER"
+chmod 700 Data "Data/$USER"
+[[ $(stat -c %d .) == $(stat -c %d "Data/$USER") ]]'
+/usr/local/lib/telide/quota "$user" "$limit"

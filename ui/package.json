@@ -1,0 +1,20 @@
+{
+ "name":"desk","publisher":"telide","version":"0.2.0","engines":{"vscode":"^1.100.0"},
+ "extensionKind":["ui"],"main":"./main.js","activationEvents":["onStartupFinished"],
+ "capabilities":{"untrustedWorkspaces":{"supported":true}},
+ "contributes":{
+ "commands":[
+ {"command":"telide.login","title":"TelIDE: Đăng nhập SSH","icon":"$(remote)"},
+ {"command":"telide.new","title":"TelIDE: Tạo session","icon":"$(add)"},
+ {"command":"telide.add","title":"TelIDE: Thêm tab Claude","icon":"$(new-file)"},
+ {"command":"telide.find","title":"TelIDE: Tìm session","icon":"$(search)"},
+ {"command":"telide.rename","title":"Đổi tên"},
+ {"command":"telide.pin","title":"Ghim / Bỏ ghim"},
+ {"command":"telide.archive","title":"Lưu trữ / Khôi phục"},
+ {"command":"telide.remove","title":"Xóa nhóm trống"}],
+ "views":{"explorer":[{"id":"telide.sessions","name":"TelIDE · Sessions","visibility":"visible"}]},
+ "viewsWelcome":[{"view":"telide.sessions","contents":"[Tạo session](command:telide.new)\n[Đăng nhập SSH](command:telide.login)"}],
+ "menus":{
+ "view/title":[{"command":"telide.new","when":"view == telide.sessions","group":"navigation@1"},{"command":"telide.find","when":"view == telide.sessions","group":"navigation@2"},{"command":"telide.login","when":"view == telide.sessions","group":"navigation@3"}],
+ "view/item/context":[{"command":"telide.add","when":"viewItem == session","group":"inline"},{"command":"telide.rename","when":"view == telide.sessions"},{"command":"telide.pin","when":"viewItem == session"},{"command":"telide.archive","when":"viewItem == session"},{"command":"telide.remove","when":"viewItem == session"}]
+ }}}

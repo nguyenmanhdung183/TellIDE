@@ -3,6 +3,7 @@ const path=require('node:path')
 const {inventory}=require('./harness')
 const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 exports.activate=ctx=>{
+ require("./usage")(ctx)
  const status=v.window.createStatusBarItem(v.StatusBarAlignment.Left,80)
  status.text='$(tools) HarnessKit'
  status.command='telide.skills'
